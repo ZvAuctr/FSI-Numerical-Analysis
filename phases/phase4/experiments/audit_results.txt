@@ -1,0 +1,3 @@
+Substeps -> characteristic quartic, Cayley transform, scaled Jordan coefficient PASS
+Lift defect identity (C2) in raw coordinates for arbitrary new V PASS
+Exported integer table versus raw substeps, exact scalar balance PASS

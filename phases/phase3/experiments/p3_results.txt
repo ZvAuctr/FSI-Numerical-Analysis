@@ -1,0 +1,15 @@
+Exact critical Jordan identity, nilpotency, splitting coefficient and interior-mode example: PASS
+mpmath 1.3.0 dps 65 SymPy 1.14.0
+fixed safety: N, mode i, finite sampled maximum over indicated step indices
+8 1 1.3061342089
+256 1 1.2912176682
+256 70 1.6210331813
+256 256 2.9763795671
+top mode r=0.5: epsilon, test step, scaled operator norm, predicted limiting constant
+0.01 6 1.2621135325497 1.3038404810405
+0.0001 61 1.3002561643127 1.3038404810405
+1.0e-8 6084 1.3038052189218 1.3038404810405
+exact continuous histories, T=1: N, epsilon, elapsed time, |x_j|, predicted leading scale
+64 0.00024414 0.999633841 13.0104790845 13.0884800117
+512 3.8147e-6 0.999994278 104.358345999 104.435230904
+4096 5.9605e-8 0.999999911 835.128496144 835.205268691

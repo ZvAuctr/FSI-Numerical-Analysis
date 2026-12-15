@@ -1,0 +1,15 @@
+Post-archive SHA-256 readback (archive member vs workspace file)
+7a8033f4583810c4922abb012ddbbf70d40dba5bb9a502e47dc80574a09c4d11  phase2/FILELIST.zh.md  OK
+be8d51e761827f058758d84764a9119fd3f52624c8a5822dddcc371861efff12  phase2/LiteratureEvidence.md  OK
+905687a7279e5f5d4cc19d190350bd65c3333937d5eb2b6731f376839037d85e  phase2/NoveltyReview.md  OK
+124229fb494a496a05fefcd730880c9e85902d2a87fafeab19f686122e2a8920  phase2/P2-Quadrature.md  OK
+6e8cbbd307642b80aaa95fc54344623b7d77d8a47639a6783a180983f48eddbd  phase2/P3-Stability.md  OK
+6aff50a3744546f5f420da058eaebaa9492de3f490b7fa14dc7c534c8031e628  phase2/ProofAudit.md  OK
+644adf7aa0055c58ad8393094c1990f220309c8100008a53499e2086651894e8  phase2/RemainingProblems.md  OK
+8164507e7274812b40f9e4d85a344c219443b3ec043433d340ab209883bef4ec  phase2/Summary.zh.md  OK
+87752fee92dc8963a88c33c38a94dd8fc710a325ec4551a7f997b4be896c3d53  phase2/experiments/README.md  OK
+171a046227f178b396c3768af561df4ca0bdab34758da10f49fdbecbf4ce27d9  phase2/experiments/p2_results.txt  OK
+b8fd0d94da34a9db4cc986b94f74af8dcbacca58480ed87093f97c863e3c34ea  phase2/experiments/p2_verify.py  OK
+6ca9415e0bdacabc9f57542be1a9f4e5c8052f0d52366929112d49d9960d881b  phase2/experiments/p3_results.txt  OK
+d5115cad66cb5cb3aa28abcac395aef6044b29094d9eac4defbacdaf17ff5b17  phase2/experiments/p3_verify.py  OK
+2367d813f300fae8acc83ec1f55e06f16f4dae7ceaa395288d4695d29392f565  FSI-Round9-Phase2.zip  33666 bytes

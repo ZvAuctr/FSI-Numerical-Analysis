@@ -1,0 +1,4 @@
+Integer polynomial identities: 10+10 symmetric entries PASS.
+Cancellation of apparent zero-mass and zero-frequency poles: PASS.
+Both boundary slow-space energy identities: PASS.
+Full energy numerator nonzero terms: 227

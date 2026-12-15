@@ -1,0 +1,10 @@
+Python 3.12.14 SymPy 1.14.0
+Raw two-solve state matrix: symbolic characteristic identity verified.
+Cayley coefficients and third Hurwitz determinant: symbolic identities verified.
+Exact Schur recursion vs strict inequalities: 360 cases, 140 strictly stable.
+pair, t=1: strict below/at/above [True, False, False]; factor (z**2 - z + 1)*(2*z**2 - 2*z + 1)
+double flip, t=2: strict below/at/above [True, False, False]; factor (z + 1)**2*(5*z**2 - 2*z + 1)/4
+simple flip, t=1: strict below/at/above [True, False, False]; factor (z + 1)*(17*z**3 - 21*z**2 + 11*z + 1)/16
+At t=1 only the low mode is unstable in the 2-mode counterexample.
+N=16: exact high-mode threshold 16/65; other modes strictly stable there.
+N=18: exact high-mode threshold 8/41; other modes strictly stable there.

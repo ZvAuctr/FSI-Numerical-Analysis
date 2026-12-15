@@ -1,0 +1,6 @@
+Analytic exceptions: [4, 5, 8, 11] ; N=8 contains all N=4 frequencies.
+N,visited,axis leaves,Fourier leaves,max depth: 4 383 61 226 5
+N,visited,axis leaves,Fourier leaves,max depth: 5 775 77 504 6
+N,visited,axis leaves,Fourier leaves,max depth: 11 415 61 250 5
+Boundary algebra: 96 exact row-space/positivity checks PASS; N>=4 has no further aliasing.
+Three exact interpolation identities for the N=3 equality case PASS.

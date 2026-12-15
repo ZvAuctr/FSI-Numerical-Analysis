@@ -1,0 +1,16 @@
+SHA-256 read back from archive; compared with original file bytes and manifest entries.
+19173ededbf4e55ddf89565a49933d8734a08689e3dc6cb2ed261e059d93a0cb  phase3/FILELIST.zh.md  OK
+41a776f1d2fa1f0349fde7a6e94a98230820f8c4fdbb55d16abaf503a79f8632  phase3/LiteratureEvidence.md  OK
+9d30b061608de39c8ab604642d381432cf4f00e654a160bd54eabae35b271af4  phase3/NoveltyReview.md  OK
+d8475f628d57063b88023fbf4f642a5024c2d58534040a616f07497722796c7e  phase3/P2-Generalization.md  OK
+e19d85fd592a1e879ed35f7e697646e71ae53566e454453fa9f0a5a2a015d1d0  phase3/P3-UniformStability.md  OK
+d1dc32e0ca900c8b717bfc278fde72ff109d7fdee9d57db4ad9a55a8663c32da  phase3/ProgressComparison.zh.md  OK
+337df7be8105dfeccee498d3dc2f30376af5c44fa6c2f17e820aae95bf174861  phase3/ProofAudit.md  OK
+fc10a7a1313f2008d959905de2815a6363688d62fce79d47fcf27c6a62da32eb  phase3/RemainingProblems.md  OK
+5352685a3529be5f64943daea708df34a82168381da711824d47f72ee57437a1  phase3/Summary.zh.md  OK
+5673088a96e37902dc4ce2ed2bd6f6f643ee2d95531b8d21d551357dfaf86d9e  phase3/experiments/README.md  OK
+ff3a7e4a97fcb160cf630c8bba25c54c7588c0739b62fdbf5a45d4bb5f41b941  phase3/experiments/p2_check.py  OK
+15f1dd16ac274d3908a4737095795d36b49562d23201b0b0a4a3a8b7017ffc58  phase3/experiments/p2_results.txt  OK
+b5ec9f2e0d8678102bc9692df75c5d9cf9fe5c913d6c2b3e9e208b70303c7fd2  phase3/experiments/p3_check.py  OK
+2a534d7297d8b495240e26f0abe75a54671c924d56469c55d3116b4ae7faed26  phase3/experiments/p3_results.txt  OK
+ad6c6c97437617d07aa0b696c01df70d8d3cfc030165851c74c4fea77c729abb  FSI-Round9-Phase3.zip  32694 bytes
